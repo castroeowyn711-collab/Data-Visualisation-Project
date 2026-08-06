@@ -1,0 +1,337 @@
+time,city,country,temperature,feels_like,humidity,pressure,weather_code,weather,wind_speed,clouds,precipitation
+2026-01-25T00:00,London,United Kingdom,7.5,4.1,83,993.1,80,Slight rain showers,3.96,100,0.1
+2026-01-25T01:00,London,United Kingdom,7.5,4.5,85,993.1,61,Slight rain,3.41,100,0.1
+2026-01-25T02:00,London,United Kingdom,7.7,4.8,84,993.1,3,Overcast,3.26,96,0.0
+2026-01-25T03:00,London,United Kingdom,7.6,5.1,86,992.3,61,Slight rain,2.64,100,0.2
+2026-01-25T04:00,London,United Kingdom,7.5,4.8,87,992.7,61,Slight rain,2.98,100,0.2
+2026-01-25T05:00,London,United Kingdom,7.5,4.9,84,992.3,80,Slight rain showers,2.62,95,0.0
+2026-01-25T06:00,London,United Kingdom,7.2,4.7,86,992.3,80,Slight rain showers,2.59,94,0.1
+2026-01-25T07:00,London,United Kingdom,7.2,4.5,87,991.7,3,Overcast,2.86,99,0.0
+2026-01-25T08:00,London,United Kingdom,7.2,4.7,87,991.8,80,Slight rain showers,2.64,100,0.3
+2026-01-25T09:00,London,United Kingdom,7.2,4.9,89,992.5,80,Slight rain showers,2.31,100,0.0
+2026-01-25T10:00,London,United Kingdom,7.5,5.1,88,992.4,3,Overcast,2.53,100,0.0
+2026-01-25T11:00,London,United Kingdom,7.2,4.3,87,993.0,80,Slight rain showers,3.35,100,0.1
+2026-01-25T12:00,London,United Kingdom,7.6,4.4,78,992.9,61,Slight rain,3.38,100,0.0
+2026-01-25T13:00,London,United Kingdom,7.8,4.8,77,992.5,3,Overcast,3.03,100,0.0
+2026-01-25T14:00,London,United Kingdom,7.8,4.5,77,993.3,3,Overcast,3.6,100,0.0
+2026-01-25T15:00,London,United Kingdom,7.7,4.6,73,993.6,3,Overcast,2.93,95,0.0
+2026-01-25T16:00,London,United Kingdom,7.1,3.9,79,993.9,3,Overcast,3.18,98,0.0
+2026-01-25T17:00,London,United Kingdom,6.7,3.8,81,994.0,2,Partly cloudy,2.85,70,0.0
+2026-01-25T18:00,London,United Kingdom,6.1,3.1,84,995.4,3,Overcast,2.88,99,0.0
+2026-01-25T19:00,London,United Kingdom,5.9,3.0,83,995.6,3,Overcast,2.66,100,0.0
+2026-01-25T20:00,London,United Kingdom,5.6,2.5,84,997.0,3,Overcast,2.75,100,0.0
+2026-01-25T21:00,London,United Kingdom,5.8,3.0,86,998.0,3,Overcast,2.51,100,0.0
+2026-01-25T22:00,London,United Kingdom,6.1,3.1,84,998.4,3,Overcast,2.75,100,0.0
+2026-01-25T23:00,London,United Kingdom,5.9,3.1,87,998.9,3,Overcast,2.56,100,0.0
+2026-01-26T00:00,London,United Kingdom,5.8,3.1,87,999.3,3,Overcast,2.4,100,0.0
+2026-01-26T01:00,London,United Kingdom,5.5,2.6,86,999.4,3,Overcast,2.56,100,0.0
+2026-01-26T02:00,London,United Kingdom,5.3,2.5,84,999.8,3,Overcast,2.28,100,0.0
+2026-01-26T03:00,London,United Kingdom,5.1,2.2,85,1000.1,3,Overcast,2.33,100,0.0
+2026-01-26T04:00,London,United Kingdom,4.9,2.2,85,1000.3,3,Overcast,1.86,96,0.0
+2026-01-26T05:00,London,United Kingdom,4.9,2.6,85,1000.8,3,Overcast,1.22,83,0.0
+2026-01-26T06:00,London,United Kingdom,4.7,2.3,86,1001.3,3,Overcast,1.35,90,0.0
+2026-01-26T07:00,London,United Kingdom,4.7,2.3,86,1001.9,3,Overcast,1.35,100,0.0
+2026-01-26T08:00,London,United Kingdom,4.6,1.8,85,1002.1,3,Overcast,2.01,100,0.0
+2026-01-26T09:00,London,United Kingdom,4.6,1.9,86,1002.4,3,Overcast,1.91,100,0.0
+2026-01-26T10:00,London,United Kingdom,4.8,2.0,85,1002.3,3,Overcast,2.2,99,0.0
+2026-01-26T11:00,London,United Kingdom,5.1,1.7,83,1001.6,3,Overcast,3.22,99,0.0
+2026-01-26T12:00,London,United Kingdom,5.7,2.5,80,1001.5,3,Overcast,2.89,99,0.0
+2026-01-26T13:00,London,United Kingdom,6.0,2.9,78,1001.5,3,Overcast,2.68,99,0.0
+2026-01-26T14:00,London,United Kingdom,6.6,3.4,76,1001.0,3,Overcast,2.85,99,0.0
+2026-01-26T15:00,London,United Kingdom,7.1,3.7,75,1000.1,3,Overcast,3.29,100,0.0
+2026-01-26T16:00,London,United Kingdom,7.2,3.9,75,999.4,3,Overcast,3.19,100,0.0
+2026-01-26T17:00,London,United Kingdom,7.2,3.8,75,999.5,3,Overcast,3.3,100,0.0
+2026-01-26T18:00,London,United Kingdom,7.0,4.0,79,999.7,3,Overcast,2.76,100,0.0
+2026-01-26T19:00,London,United Kingdom,6.9,4.0,82,999.2,3,Overcast,2.84,100,0.0
+2026-01-26T20:00,London,United Kingdom,6.9,4.0,85,998.4,61,Slight rain,3.05,100,0.0
+2026-01-26T21:00,London,United Kingdom,6.9,3.8,88,997.4,61,Slight rain,3.58,100,0.7
+2026-01-26T22:00,London,United Kingdom,7.1,3.8,87,996.0,61,Slight rain,4.16,100,0.3
+2026-01-26T23:00,London,United Kingdom,7.2,4.1,86,995.3,3,Overcast,3.62,100,0.0
+2026-01-27T00:00,London,United Kingdom,7.1,3.5,85,994.1,61,Slight rain,4.36,100,0.2
+2026-01-27T01:00,London,United Kingdom,6.9,3.2,85,993.0,61,Slight rain,4.58,100,0.3
+2026-01-27T02:00,London,United Kingdom,6.6,2.8,86,991.6,61,Slight rain,4.83,100,0.1
+2026-01-27T03:00,London,United Kingdom,6.6,2.5,86,989.9,61,Slight rain,5.32,100,0.6
+2026-01-27T04:00,London,United Kingdom,6.6,2.3,86,988.4,61,Slight rain,5.73,100,1.3
+2026-01-27T05:00,London,United Kingdom,6.7,1.9,83,986.2,61,Slight rain,6.49,100,2.1
+2026-01-27T06:00,London,United Kingdom,6.5,1.5,84,985.1,63,Moderate rain,6.77,100,3.3
+2026-01-27T07:00,London,United Kingdom,6.4,2.0,83,984.6,61,Slight rain,5.62,100,1.3
+2026-01-27T08:00,London,United Kingdom,6.5,2.5,85,984.1,61,Slight rain,4.97,100,0.8
+2026-01-27T09:00,London,United Kingdom,6.9,3.0,86,983.7,61,Slight rain,5.03,100,0.7
+2026-01-27T10:00,London,United Kingdom,7.4,3.6,86,983.7,61,Slight rain,5.06,100,0.7
+2026-01-27T11:00,London,United Kingdom,8.1,4.5,85,983.7,61,Slight rain,4.83,100,0.1
+2026-01-27T12:00,London,United Kingdom,9.3,6.0,81,983.4,3,Overcast,4.44,100,0.0
+2026-01-27T13:00,London,United Kingdom,10.5,6.9,74,983.5,3,Overcast,4.93,100,0.0
+2026-01-27T14:00,London,United Kingdom,11.0,7.0,68,983.7,3,Overcast,5.47,100,0.0
+2026-01-27T15:00,London,United Kingdom,10.7,6.0,62,984.7,3,Overcast,6.09,94,0.0
+2026-01-27T16:00,London,United Kingdom,9.9,5.8,66,985.7,2,Partly cloudy,5.1,43,0.0
+2026-01-27T17:00,London,United Kingdom,9.3,5.7,70,986.6,2,Partly cloudy,4.27,57,0.0
+2026-01-27T18:00,London,United Kingdom,8.8,5.4,73,987.7,1,Mainly clear,3.92,37,0.0
+2026-01-27T19:00,London,United Kingdom,8.2,5.1,77,988.3,2,Partly cloudy,3.33,46,0.0
+2026-01-27T20:00,London,United Kingdom,7.6,4.6,81,989.0,1,Mainly clear,3.22,32,0.0
+2026-01-27T21:00,London,United Kingdom,7.0,4.2,84,989.5,1,Mainly clear,2.82,27,0.0
+2026-01-27T22:00,London,United Kingdom,6.1,3.8,89,989.9,1,Mainly clear,2.0,29,0.0
+2026-01-27T23:00,London,United Kingdom,5.6,3.5,92,990.3,2,Partly cloudy,1.5,49,0.0
+2026-01-28T00:00,London,United Kingdom,5.3,3.2,93,991.2,1,Mainly clear,1.4,48,0.0
+2026-01-28T01:00,London,United Kingdom,5.2,3.2,92,991.6,1,Mainly clear,1.1,36,0.0
+2026-01-28T02:00,London,United Kingdom,4.9,3.1,93,992.3,2,Partly cloudy,0.81,78,0.0
+2026-01-28T03:00,London,United Kingdom,4.4,2.4,94,992.8,3,Overcast,1.08,92,0.0
+2026-01-28T04:00,London,United Kingdom,4.2,2.1,95,993.2,3,Overcast,1.21,99,0.0
+2026-01-28T05:00,London,United Kingdom,4.3,2.3,95,993.4,3,Overcast,1.06,97,0.0
+2026-01-28T06:00,London,United Kingdom,4.3,2.3,95,993.6,3,Overcast,0.98,100,0.0
+2026-01-28T07:00,London,United Kingdom,4.3,2.4,95,994.1,1,Mainly clear,0.81,53,0.0
+2026-01-28T08:00,London,United Kingdom,4.2,2.3,94,994.5,1,Mainly clear,0.78,34,0.0
+2026-01-28T09:00,London,United Kingdom,4.2,2.3,93,994.8,0,Clear sky,0.64,11,0.0
+2026-01-28T10:00,London,United Kingdom,5.3,3.5,92,995.0,0,Clear sky,0.81,10,0.0
+2026-01-28T11:00,London,United Kingdom,7.0,5.2,84,995.6,0,Clear sky,0.94,5,0.0
+2026-01-28T12:00,London,United Kingdom,8.3,6.2,75,995.2,2,Partly cloudy,1.53,80,0.0
+2026-01-28T13:00,London,United Kingdom,9.2,6.4,63,994.9,1,Mainly clear,2.18,18,0.0
+2026-01-28T14:00,London,United Kingdom,9.7,6.7,57,994.6,0,Clear sky,2.28,5,0.0
+2026-01-28T15:00,London,United Kingdom,9.7,6.7,56,994.8,0,Clear sky,2.1,0,0.0
+2026-01-28T16:00,London,United Kingdom,9.0,6.4,64,995.1,0,Clear sky,1.81,4,0.0
+2026-01-28T17:00,London,United Kingdom,7.5,5.3,76,995.4,0,Clear sky,1.36,0,0.0
+2026-01-28T18:00,London,United Kingdom,6.2,4.2,85,995.5,0,Clear sky,1.25,0,0.0
+2026-01-28T19:00,London,United Kingdom,5.3,3.2,92,995.5,1,Mainly clear,1.42,14,0.0
+2026-01-28T20:00,London,United Kingdom,4.5,2.1,94,995.4,1,Mainly clear,1.8,26,0.0
+2026-01-28T21:00,London,United Kingdom,4.1,1.6,93,995.1,0,Clear sky,1.9,12,0.0
+2026-01-28T22:00,London,United Kingdom,3.7,1.3,93,995.2,0,Clear sky,1.57,24,0.0
+2026-01-28T23:00,London,United Kingdom,3.3,0.7,93,995.0,1,Mainly clear,1.77,40,0.0
+2026-01-29T00:00,London,United Kingdom,3.1,0.4,94,995.2,2,Partly cloudy,1.81,57,0.0
+2026-01-29T01:00,London,United Kingdom,3.1,0.3,94,995.0,3,Overcast,2.02,71,0.0
+2026-01-29T02:00,London,United Kingdom,3.2,0.3,94,994.7,3,Overcast,2.24,86,0.0
+2026-01-29T03:00,London,United Kingdom,3.4,0.4,94,994.3,3,Overcast,2.47,100,0.0
+2026-01-29T04:00,London,United Kingdom,3.6,0.4,92,993.7,3,Overcast,2.72,100,0.0
+2026-01-29T05:00,London,United Kingdom,3.8,0.6,90,993.0,3,Overcast,2.97,100,0.0
+2026-01-29T06:00,London,United Kingdom,4.1,0.7,88,992.4,3,Overcast,3.18,100,0.0
+2026-01-29T07:00,London,United Kingdom,4.4,0.8,87,992.0,61,Slight rain,3.54,100,0.3
+2026-01-29T08:00,London,United Kingdom,4.7,1.0,87,991.8,61,Slight rain,3.88,100,0.3
+2026-01-29T09:00,London,United Kingdom,5.0,1.3,87,991.6,61,Slight rain,4.05,100,0.3
+2026-01-29T10:00,London,United Kingdom,5.5,1.9,87,991.4,80,Slight rain showers,3.97,100,0.5
+2026-01-29T11:00,London,United Kingdom,5.9,2.5,87,991.2,80,Slight rain showers,3.81,100,0.5
+2026-01-29T12:00,London,United Kingdom,6.4,3.1,87,990.9,80,Slight rain showers,3.77,100,0.5
+2026-01-29T13:00,London,United Kingdom,6.8,3.5,86,990.5,3,Overcast,3.89,100,0.0
+2026-01-29T14:00,London,United Kingdom,7.3,4.0,85,990.1,3,Overcast,3.96,100,0.0
+2026-01-29T15:00,London,United Kingdom,7.5,4.3,85,989.7,3,Overcast,3.89,100,0.0
+2026-01-29T16:00,London,United Kingdom,7.3,4.4,86,989.3,3,Overcast,3.45,98,0.0
+2026-01-29T17:00,London,United Kingdom,7.0,4.2,88,988.9,3,Overcast,3.12,97,0.0
+2026-01-29T18:00,London,United Kingdom,6.7,3.9,89,988.5,3,Overcast,3.13,95,0.0
+2026-01-29T19:00,London,United Kingdom,6.8,3.9,89,988.0,61,Slight rain,3.31,97,0.1
+2026-01-29T20:00,London,United Kingdom,7.1,4.1,90,987.5,61,Slight rain,3.55,98,0.1
+2026-01-29T21:00,London,United Kingdom,7.4,4.5,90,987.0,61,Slight rain,3.62,100,0.1
+2026-01-29T22:00,London,United Kingdom,7.7,5.0,91,986.7,3,Overcast,3.4,99,0.5
+2026-01-29T23:00,London,United Kingdom,8.0,5.6,92,986.5,3,Overcast,3.06,97,0.5
+2026-01-30T00:00,London,United Kingdom,8.1,5.9,93,986.3,3,Overcast,2.8,96,0.5
+2026-01-30T01:00,London,United Kingdom,7.8,5.7,94,986.3,2,Partly cloudy,2.4,88,0.0
+2026-01-30T02:00,London,United Kingdom,7.1,5.3,94,986.3,2,Partly cloudy,1.81,79,0.0
+2026-01-30T03:00,London,United Kingdom,6.7,5.0,95,986.3,2,Partly cloudy,1.39,71,0.0
+2026-01-30T04:00,London,United Kingdom,6.5,4.8,96,986.2,3,Overcast,1.39,80,0.0
+2026-01-30T05:00,London,United Kingdom,6.6,4.8,96,986.2,3,Overcast,1.44,88,0.0
+2026-01-30T06:00,London,United Kingdom,6.7,4.9,96,986.1,3,Overcast,1.5,97,0.0
+2026-01-30T07:00,London,United Kingdom,6.8,5.1,96,986.1,61,Slight rain,1.5,98,0.4
+2026-01-30T08:00,London,United Kingdom,7.0,5.3,95,986.1,61,Slight rain,1.5,99,0.4
+2026-01-30T09:00,London,United Kingdom,7.2,5.6,94,986.2,61,Slight rain,1.48,100,0.4
+2026-01-30T10:00,London,United Kingdom,7.7,5.9,92,986.5,61,Slight rain,1.7,100,0.5
+2026-01-30T11:00,London,United Kingdom,8.2,6.1,88,986.8,61,Slight rain,2.25,100,0.5
+2026-01-30T12:00,London,United Kingdom,8.6,6.2,86,987.2,61,Slight rain,2.78,100,0.5
+2026-01-30T13:00,London,United Kingdom,8.7,6.4,85,987.6,80,Slight rain showers,2.8,100,0.4
+2026-01-30T14:00,London,United Kingdom,8.7,6.4,84,988.1,80,Slight rain showers,2.7,100,0.4
+2026-01-30T15:00,London,United Kingdom,8.6,6.3,84,988.6,80,Slight rain showers,2.48,100,0.4
+2026-01-30T16:00,London,United Kingdom,8.2,6.0,86,989.2,3,Overcast,2.26,99,0.1
+2026-01-30T17:00,London,United Kingdom,7.6,5.5,88,989.8,3,Overcast,2.0,95,0.1
+2026-01-30T18:00,London,United Kingdom,7.1,5.0,91,990.4,3,Overcast,1.82,89,0.1
+2026-01-30T19:00,London,United Kingdom,7.2,5.2,90,985.8,3,Overcast,1.63,74,0.0
+2026-01-30T20:00,London,United Kingdom,6.5,4.6,92,986.1,3,Overcast,1.5,87,0.0
+2026-01-30T21:00,London,United Kingdom,6.0,4.0,93,986.5,3,Overcast,1.3,100,0.0
+2026-01-30T22:00,London,United Kingdom,5.6,3.8,94,986.9,2,Partly cloudy,1.08,93,0.0
+2026-01-30T23:00,London,United Kingdom,5.4,3.6,94,987.2,2,Partly cloudy,0.86,87,0.0
+2026-01-31T00:00,London,United Kingdom,5.2,3.4,94,987.6,2,Partly cloudy,0.92,80,0.0
+2026-01-31T01:00,London,United Kingdom,4.9,3.0,94,988.0,3,Overcast,1.0,87,0.0
+2026-01-31T02:00,London,United Kingdom,4.6,2.6,95,988.5,3,Overcast,1.0,93,0.0
+2026-01-31T03:00,London,United Kingdom,4.4,2.4,95,988.9,3,Overcast,1.02,100,0.0
+2026-01-31T04:00,London,United Kingdom,4.3,2.3,95,989.3,45,Foggy,1.04,100,0.0
+2026-01-31T05:00,London,United Kingdom,4.3,2.3,96,989.7,45,Foggy,0.95,100,0.0
+2026-01-31T06:00,London,United Kingdom,4.3,2.4,96,990.2,45,Foggy,0.89,100,0.0
+2026-01-31T07:00,London,United Kingdom,4.1,2.2,97,991.0,45,Foggy,0.78,100,0.0
+2026-01-31T08:00,London,United Kingdom,3.8,1.9,98,992.0,45,Foggy,0.72,100,0.0
+2026-01-31T09:00,London,United Kingdom,4.0,2.1,97,992.9,45,Foggy,0.73,100,0.0
+2026-01-31T10:00,London,United Kingdom,5.0,3.2,94,993.7,2,Partly cloudy,0.7,93,0.0
+2026-01-31T11:00,London,United Kingdom,6.5,4.9,90,994.4,2,Partly cloudy,0.67,86,0.0
+2026-01-31T12:00,London,United Kingdom,7.7,6.1,85,995.0,2,Partly cloudy,0.78,79,0.0
+2026-01-31T13:00,London,United Kingdom,8.4,6.7,80,995.4,3,Overcast,1.02,86,0.0
+2026-01-31T14:00,London,United Kingdom,9.0,7.0,75,995.8,3,Overcast,1.3,92,0.0
+2026-01-31T15:00,London,United Kingdom,9.1,6.9,72,996.2,3,Overcast,1.55,99,0.0
+2026-01-31T16:00,London,United Kingdom,8.7,6.6,74,996.8,3,Overcast,1.34,96,0.0
+2026-01-31T17:00,London,United Kingdom,8.0,6.0,78,997.6,3,Overcast,1.14,93,0.0
+2026-01-31T18:00,London,United Kingdom,7.2,5.3,83,998.2,3,Overcast,1.08,90,0.0
+2026-01-31T19:00,London,United Kingdom,6.6,4.7,87,998.7,1,Mainly clear,1.08,63,0.0
+2026-01-31T20:00,London,United Kingdom,5.9,4.0,91,999.1,1,Mainly clear,1.22,37,0.0
+2026-01-31T21:00,London,United Kingdom,5.3,3.3,94,999.4,1,Mainly clear,1.22,10,0.0
+2026-01-31T22:00,London,United Kingdom,4.7,2.7,94,999.5,3,Overcast,1.08,40,0.0
+2026-01-31T23:00,London,United Kingdom,4.1,2.0,92,999.5,3,Overcast,0.91,70,0.0
+2026-01-25T00:00,London,United Kingdom,7.5,4.1,83,993.1,80,Slight rain showers,3.96,100,0.1
+2026-01-25T01:00,London,United Kingdom,7.5,4.5,85,993.1,61,Slight rain,3.41,100,0.1
+2026-01-25T02:00,London,United Kingdom,7.7,4.8,84,993.1,3,Overcast,3.26,96,0.0
+2026-01-25T03:00,London,United Kingdom,7.6,5.1,86,992.3,61,Slight rain,2.64,100,0.2
+2026-01-25T04:00,London,United Kingdom,7.5,4.8,87,992.7,61,Slight rain,2.98,100,0.2
+2026-01-25T05:00,London,United Kingdom,7.5,4.9,84,992.3,80,Slight rain showers,2.62,95,0.0
+2026-01-25T06:00,London,United Kingdom,7.2,4.7,86,992.3,80,Slight rain showers,2.59,94,0.1
+2026-01-25T07:00,London,United Kingdom,7.2,4.5,87,991.7,3,Overcast,2.86,99,0.0
+2026-01-25T08:00,London,United Kingdom,7.2,4.7,87,991.8,80,Slight rain showers,2.64,100,0.3
+2026-01-25T09:00,London,United Kingdom,7.2,4.9,89,992.5,80,Slight rain showers,2.31,100,0.0
+2026-01-25T10:00,London,United Kingdom,7.5,5.1,88,992.4,3,Overcast,2.53,100,0.0
+2026-01-25T11:00,London,United Kingdom,7.2,4.3,87,993.0,80,Slight rain showers,3.35,100,0.1
+2026-01-25T12:00,London,United Kingdom,7.6,4.4,78,992.9,61,Slight rain,3.38,100,0.0
+2026-01-25T13:00,London,United Kingdom,7.8,4.8,77,992.5,3,Overcast,3.03,100,0.0
+2026-01-25T14:00,London,United Kingdom,7.8,4.5,77,993.3,3,Overcast,3.6,100,0.0
+2026-01-25T15:00,London,United Kingdom,7.7,4.6,73,993.6,3,Overcast,2.93,95,0.0
+2026-01-25T16:00,London,United Kingdom,7.1,3.9,79,993.9,3,Overcast,3.18,98,0.0
+2026-01-25T17:00,London,United Kingdom,6.7,3.8,81,994.0,2,Partly cloudy,2.85,70,0.0
+2026-01-25T18:00,London,United Kingdom,6.1,3.1,84,995.4,3,Overcast,2.88,99,0.0
+2026-01-25T19:00,London,United Kingdom,5.9,3.0,83,995.6,3,Overcast,2.66,100,0.0
+2026-01-25T20:00,London,United Kingdom,5.6,2.5,84,997.0,3,Overcast,2.75,100,0.0
+2026-01-25T21:00,London,United Kingdom,5.8,3.0,86,998.0,3,Overcast,2.51,100,0.0
+2026-01-25T22:00,London,United Kingdom,6.1,3.1,84,998.4,3,Overcast,2.75,100,0.0
+2026-01-25T23:00,London,United Kingdom,5.9,3.1,87,998.9,3,Overcast,2.56,100,0.0
+2026-01-26T00:00,London,United Kingdom,5.8,3.1,87,999.3,3,Overcast,2.4,100,0.0
+2026-01-26T01:00,London,United Kingdom,5.5,2.6,86,999.4,3,Overcast,2.56,100,0.0
+2026-01-26T02:00,London,United Kingdom,5.3,2.5,84,999.8,3,Overcast,2.28,100,0.0
+2026-01-26T03:00,London,United Kingdom,5.1,2.2,85,1000.1,3,Overcast,2.33,100,0.0
+2026-01-26T04:00,London,United Kingdom,4.9,2.2,85,1000.3,3,Overcast,1.86,96,0.0
+2026-01-26T05:00,London,United Kingdom,4.9,2.6,85,1000.8,3,Overcast,1.22,83,0.0
+2026-01-26T06:00,London,United Kingdom,4.7,2.3,86,1001.3,3,Overcast,1.35,90,0.0
+2026-01-26T07:00,London,United Kingdom,4.7,2.3,86,1001.9,3,Overcast,1.35,100,0.0
+2026-01-26T08:00,London,United Kingdom,4.6,1.8,85,1002.1,3,Overcast,2.01,100,0.0
+2026-01-26T09:00,London,United Kingdom,4.6,1.9,86,1002.4,3,Overcast,1.91,100,0.0
+2026-01-26T10:00,London,United Kingdom,4.8,2.0,85,1002.3,3,Overcast,2.2,99,0.0
+2026-01-26T11:00,London,United Kingdom,5.1,1.7,83,1001.6,3,Overcast,3.22,99,0.0
+2026-01-26T12:00,London,United Kingdom,5.7,2.5,80,1001.5,3,Overcast,2.89,99,0.0
+2026-01-26T13:00,London,United Kingdom,6.0,2.9,78,1001.5,3,Overcast,2.68,99,0.0
+2026-01-26T14:00,London,United Kingdom,6.6,3.4,76,1001.0,3,Overcast,2.85,99,0.0
+2026-01-26T15:00,London,United Kingdom,7.1,3.7,75,1000.1,3,Overcast,3.29,100,0.0
+2026-01-26T16:00,London,United Kingdom,7.2,3.9,75,999.4,3,Overcast,3.19,100,0.0
+2026-01-26T17:00,London,United Kingdom,7.2,3.8,75,999.5,3,Overcast,3.3,100,0.0
+2026-01-26T18:00,London,United Kingdom,7.0,4.0,79,999.7,3,Overcast,2.76,100,0.0
+2026-01-26T19:00,London,United Kingdom,6.9,4.0,82,999.2,3,Overcast,2.84,100,0.0
+2026-01-26T20:00,London,United Kingdom,6.9,4.0,85,998.4,61,Slight rain,3.05,100,0.0
+2026-01-26T21:00,London,United Kingdom,6.9,3.8,88,997.4,61,Slight rain,3.58,100,0.7
+2026-01-26T22:00,London,United Kingdom,7.1,3.8,87,996.0,61,Slight rain,4.16,100,0.3
+2026-01-26T23:00,London,United Kingdom,7.2,4.1,86,995.3,3,Overcast,3.62,100,0.0
+2026-01-27T00:00,London,United Kingdom,7.1,3.5,85,994.1,61,Slight rain,4.36,100,0.2
+2026-01-27T01:00,London,United Kingdom,6.9,3.2,85,993.0,61,Slight rain,4.58,100,0.3
+2026-01-27T02:00,London,United Kingdom,6.6,2.8,86,991.6,61,Slight rain,4.83,100,0.1
+2026-01-27T03:00,London,United Kingdom,6.6,2.5,86,989.9,61,Slight rain,5.32,100,0.6
+2026-01-27T04:00,London,United Kingdom,6.6,2.3,86,988.4,61,Slight rain,5.73,100,1.3
+2026-01-27T05:00,London,United Kingdom,6.7,1.9,83,986.2,61,Slight rain,6.49,100,2.1
+2026-01-27T06:00,London,United Kingdom,6.5,1.5,84,985.1,63,Moderate rain,6.77,100,3.3
+2026-01-27T07:00,London,United Kingdom,6.4,2.0,83,984.6,61,Slight rain,5.62,100,1.3
+2026-01-27T08:00,London,United Kingdom,6.5,2.5,85,984.1,61,Slight rain,4.97,100,0.8
+2026-01-27T09:00,London,United Kingdom,6.9,3.0,86,983.7,61,Slight rain,5.03,100,0.7
+2026-01-27T10:00,London,United Kingdom,7.4,3.6,86,983.7,61,Slight rain,5.06,100,0.7
+2026-01-27T11:00,London,United Kingdom,8.1,4.5,85,983.7,61,Slight rain,4.83,100,0.1
+2026-01-27T12:00,London,United Kingdom,9.3,6.0,81,983.4,3,Overcast,4.44,100,0.0
+2026-01-27T13:00,London,United Kingdom,10.5,6.9,74,983.5,3,Overcast,4.93,100,0.0
+2026-01-27T14:00,London,United Kingdom,11.0,7.0,68,983.7,3,Overcast,5.47,100,0.0
+2026-01-27T15:00,London,United Kingdom,10.7,6.0,62,984.7,3,Overcast,6.09,94,0.0
+2026-01-27T16:00,London,United Kingdom,9.9,5.8,66,985.7,2,Partly cloudy,5.1,43,0.0
+2026-01-27T17:00,London,United Kingdom,9.3,5.7,70,986.6,2,Partly cloudy,4.27,57,0.0
+2026-01-27T18:00,London,United Kingdom,8.8,5.4,73,987.7,1,Mainly clear,3.92,37,0.0
+2026-01-27T19:00,London,United Kingdom,8.2,5.1,77,988.3,2,Partly cloudy,3.33,46,0.0
+2026-01-27T20:00,London,United Kingdom,7.6,4.6,81,989.0,1,Mainly clear,3.22,32,0.0
+2026-01-27T21:00,London,United Kingdom,7.0,4.2,84,989.5,1,Mainly clear,2.82,27,0.0
+2026-01-27T22:00,London,United Kingdom,6.1,3.8,89,989.9,1,Mainly clear,2.0,29,0.0
+2026-01-27T23:00,London,United Kingdom,5.6,3.5,92,990.3,2,Partly cloudy,1.5,49,0.0
+2026-01-28T00:00,London,United Kingdom,5.3,3.2,93,991.2,1,Mainly clear,1.4,48,0.0
+2026-01-28T01:00,London,United Kingdom,5.2,3.2,92,991.6,1,Mainly clear,1.1,36,0.0
+2026-01-28T02:00,London,United Kingdom,4.9,3.1,93,992.3,2,Partly cloudy,0.81,78,0.0
+2026-01-28T03:00,London,United Kingdom,4.4,2.4,94,992.8,3,Overcast,1.08,92,0.0
+2026-01-28T04:00,London,United Kingdom,4.2,2.1,95,993.2,3,Overcast,1.21,99,0.0
+2026-01-28T05:00,London,United Kingdom,4.3,2.3,95,993.4,3,Overcast,1.06,97,0.0
+2026-01-28T06:00,London,United Kingdom,4.3,2.3,95,993.6,3,Overcast,0.98,100,0.0
+2026-01-28T07:00,London,United Kingdom,4.3,2.4,95,994.1,1,Mainly clear,0.81,53,0.0
+2026-01-28T08:00,London,United Kingdom,4.2,2.3,94,994.5,1,Mainly clear,0.78,34,0.0
+2026-01-28T09:00,London,United Kingdom,4.2,2.3,93,994.8,0,Clear sky,0.64,11,0.0
+2026-01-28T10:00,London,United Kingdom,5.3,3.5,92,995.0,0,Clear sky,0.81,10,0.0
+2026-01-28T11:00,London,United Kingdom,7.0,5.2,84,995.6,0,Clear sky,0.94,5,0.0
+2026-01-28T12:00,London,United Kingdom,8.3,6.2,75,995.2,2,Partly cloudy,1.53,80,0.0
+2026-01-28T13:00,London,United Kingdom,9.2,6.4,63,994.9,1,Mainly clear,2.18,18,0.0
+2026-01-28T14:00,London,United Kingdom,9.7,6.7,57,994.6,0,Clear sky,2.28,5,0.0
+2026-01-28T15:00,London,United Kingdom,9.7,6.7,56,994.8,0,Clear sky,2.1,0,0.0
+2026-01-28T16:00,London,United Kingdom,9.0,6.4,64,995.1,0,Clear sky,1.81,4,0.0
+2026-01-28T17:00,London,United Kingdom,7.5,5.3,76,995.4,0,Clear sky,1.36,0,0.0
+2026-01-28T18:00,London,United Kingdom,6.2,4.2,85,995.5,0,Clear sky,1.25,0,0.0
+2026-01-28T19:00,London,United Kingdom,5.3,3.2,92,995.5,1,Mainly clear,1.42,14,0.0
+2026-01-28T20:00,London,United Kingdom,4.5,2.1,94,995.4,1,Mainly clear,1.8,26,0.0
+2026-01-28T21:00,London,United Kingdom,4.1,1.6,93,995.1,0,Clear sky,1.9,12,0.0
+2026-01-28T22:00,London,United Kingdom,3.7,1.3,93,995.2,0,Clear sky,1.57,24,0.0
+2026-01-28T23:00,London,United Kingdom,3.3,0.7,93,995.0,1,Mainly clear,1.77,40,0.0
+2026-01-29T00:00,London,United Kingdom,3.1,0.4,94,995.2,2,Partly cloudy,1.81,57,0.0
+2026-01-29T01:00,London,United Kingdom,3.1,0.3,94,995.0,3,Overcast,2.02,71,0.0
+2026-01-29T02:00,London,United Kingdom,3.2,0.3,94,994.7,3,Overcast,2.24,86,0.0
+2026-01-29T03:00,London,United Kingdom,3.4,0.4,94,994.3,3,Overcast,2.47,100,0.0
+2026-01-29T04:00,London,United Kingdom,3.6,0.4,92,993.7,3,Overcast,2.72,100,0.0
+2026-01-29T05:00,London,United Kingdom,3.8,0.6,90,993.0,3,Overcast,2.97,100,0.0
+2026-01-29T06:00,London,United Kingdom,4.1,0.7,88,992.4,3,Overcast,3.18,100,0.0
+2026-01-29T07:00,London,United Kingdom,4.4,0.8,87,992.0,61,Slight rain,3.54,100,0.3
+2026-01-29T08:00,London,United Kingdom,4.7,1.0,87,991.8,61,Slight rain,3.88,100,0.3
+2026-01-29T09:00,London,United Kingdom,5.0,1.3,87,991.6,61,Slight rain,4.05,100,0.3
+2026-01-29T10:00,London,United Kingdom,5.5,1.9,87,991.4,80,Slight rain showers,3.97,100,0.5
+2026-01-29T11:00,London,United Kingdom,5.9,2.5,87,991.2,80,Slight rain showers,3.81,100,0.5
+2026-01-29T12:00,London,United Kingdom,6.4,3.1,87,990.9,80,Slight rain showers,3.77,100,0.5
+2026-01-29T13:00,London,United Kingdom,6.8,3.5,86,990.5,3,Overcast,3.89,100,0.0
+2026-01-29T14:00,London,United Kingdom,7.3,4.0,85,990.1,3,Overcast,3.96,100,0.0
+2026-01-29T15:00,London,United Kingdom,7.5,4.3,85,989.7,3,Overcast,3.89,100,0.0
+2026-01-29T16:00,London,United Kingdom,7.3,4.4,86,989.3,3,Overcast,3.45,98,0.0
+2026-01-29T17:00,London,United Kingdom,7.0,4.2,88,988.9,3,Overcast,3.12,97,0.0
+2026-01-29T18:00,London,United Kingdom,6.7,3.9,89,988.5,3,Overcast,3.13,95,0.0
+2026-01-29T19:00,London,United Kingdom,6.8,3.9,89,988.0,61,Slight rain,3.31,97,0.1
+2026-01-29T20:00,London,United Kingdom,7.1,4.1,90,987.5,61,Slight rain,3.55,98,0.1
+2026-01-29T21:00,London,United Kingdom,7.4,4.5,90,987.0,61,Slight rain,3.62,100,0.1
+2026-01-29T22:00,London,United Kingdom,7.7,5.0,91,986.7,3,Overcast,3.4,99,0.5
+2026-01-29T23:00,London,United Kingdom,8.0,5.6,92,986.5,3,Overcast,3.06,97,0.5
+2026-01-30T00:00,London,United Kingdom,8.1,5.9,93,986.3,3,Overcast,2.8,96,0.5
+2026-01-30T01:00,London,United Kingdom,7.8,5.7,94,986.3,2,Partly cloudy,2.4,88,0.0
+2026-01-30T02:00,London,United Kingdom,7.1,5.3,94,986.3,2,Partly cloudy,1.81,79,0.0
+2026-01-30T03:00,London,United Kingdom,6.7,5.0,95,986.3,2,Partly cloudy,1.39,71,0.0
+2026-01-30T04:00,London,United Kingdom,6.5,4.8,96,986.2,3,Overcast,1.39,80,0.0
+2026-01-30T05:00,London,United Kingdom,6.6,4.8,96,986.2,3,Overcast,1.44,88,0.0
+2026-01-30T06:00,London,United Kingdom,6.7,4.9,96,986.1,3,Overcast,1.5,97,0.0
+2026-01-30T07:00,London,United Kingdom,6.8,5.1,96,986.1,61,Slight rain,1.5,98,0.4
+2026-01-30T08:00,London,United Kingdom,7.0,5.3,95,986.1,61,Slight rain,1.5,99,0.4
+2026-01-30T09:00,London,United Kingdom,7.2,5.6,94,986.2,61,Slight rain,1.48,100,0.4
+2026-01-30T10:00,London,United Kingdom,7.7,5.9,92,986.5,61,Slight rain,1.7,100,0.5
+2026-01-30T11:00,London,United Kingdom,8.2,6.1,88,986.8,61,Slight rain,2.25,100,0.5
+2026-01-30T12:00,London,United Kingdom,8.6,6.2,86,987.2,61,Slight rain,2.78,100,0.5
+2026-01-30T13:00,London,United Kingdom,8.7,6.4,85,987.6,80,Slight rain showers,2.8,100,0.4
+2026-01-30T14:00,London,United Kingdom,8.7,6.4,84,988.1,80,Slight rain showers,2.7,100,0.4
+2026-01-30T15:00,London,United Kingdom,8.6,6.3,84,988.6,80,Slight rain showers,2.48,100,0.4
+2026-01-30T16:00,London,United Kingdom,8.2,6.0,86,989.2,3,Overcast,2.26,99,0.1
+2026-01-30T17:00,London,United Kingdom,7.6,5.5,88,989.8,3,Overcast,2.0,95,0.1
+2026-01-30T18:00,London,United Kingdom,7.1,5.0,91,990.4,3,Overcast,1.82,89,0.1
+2026-01-30T19:00,London,United Kingdom,7.2,5.2,90,985.8,3,Overcast,1.63,74,0.0
+2026-01-30T20:00,London,United Kingdom,6.5,4.6,92,986.1,3,Overcast,1.5,87,0.0
+2026-01-30T21:00,London,United Kingdom,6.0,4.0,93,986.5,3,Overcast,1.3,100,0.0
+2026-01-30T22:00,London,United Kingdom,5.6,3.8,94,986.9,2,Partly cloudy,1.08,93,0.0
+2026-01-30T23:00,London,United Kingdom,5.4,3.6,94,987.2,2,Partly cloudy,0.86,87,0.0
+2026-01-31T00:00,London,United Kingdom,5.2,3.4,94,987.6,2,Partly cloudy,0.92,80,0.0
+2026-01-31T01:00,London,United Kingdom,4.9,3.0,94,988.0,3,Overcast,1.0,87,0.0
+2026-01-31T02:00,London,United Kingdom,4.6,2.6,95,988.5,3,Overcast,1.0,93,0.0
+2026-01-31T03:00,London,United Kingdom,4.4,2.4,95,988.9,3,Overcast,1.02,100,0.0
+2026-01-31T04:00,London,United Kingdom,4.3,2.3,95,989.3,45,Foggy,1.04,100,0.0
+2026-01-31T05:00,London,United Kingdom,4.3,2.3,96,989.7,45,Foggy,0.95,100,0.0
+2026-01-31T06:00,London,United Kingdom,4.3,2.4,96,990.2,45,Foggy,0.89,100,0.0
+2026-01-31T07:00,London,United Kingdom,4.1,2.2,97,991.0,45,Foggy,0.78,100,0.0
+2026-01-31T08:00,London,United Kingdom,3.8,1.9,98,992.0,45,Foggy,0.72,100,0.0
+2026-01-31T09:00,London,United Kingdom,4.0,2.1,97,992.9,45,Foggy,0.73,100,0.0
+2026-01-31T10:00,London,United Kingdom,5.0,3.2,94,993.7,2,Partly cloudy,0.7,93,0.0
+2026-01-31T11:00,London,United Kingdom,6.5,4.9,90,994.4,2,Partly cloudy,0.67,86,0.0
+2026-01-31T12:00,London,United Kingdom,7.7,6.1,85,995.0,2,Partly cloudy,0.78,79,0.0
+2026-01-31T13:00,London,United Kingdom,8.4,6.7,80,995.4,3,Overcast,1.02,86,0.0
+2026-01-31T14:00,London,United Kingdom,9.0,7.0,75,995.8,3,Overcast,1.3,92,0.0
+2026-01-31T15:00,London,United Kingdom,9.1,6.9,72,996.2,3,Overcast,1.55,99,0.0
+2026-01-31T16:00,London,United Kingdom,8.7,6.6,74,996.8,3,Overcast,1.34,96,0.0
+2026-01-31T17:00,London,United Kingdom,8.0,6.0,78,997.6,3,Overcast,1.14,93,0.0
+2026-01-31T18:00,London,United Kingdom,7.2,5.3,83,998.2,3,Overcast,1.08,90,0.0
+2026-01-31T19:00,London,United Kingdom,6.6,4.7,87,998.7,1,Mainly clear,1.08,63,0.0
+2026-01-31T20:00,London,United Kingdom,5.9,4.0,91,999.1,1,Mainly clear,1.22,37,0.0
+2026-01-31T21:00,London,United Kingdom,5.3,3.3,94,999.4,1,Mainly clear,1.22,10,0.0
+2026-01-31T22:00,London,United Kingdom,4.7,2.7,94,999.5,3,Overcast,1.08,40,0.0
+2026-01-31T23:00,London,United Kingdom,4.1,2.0,92,999.5,3,Overcast,0.91,70,0.0
